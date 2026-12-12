@@ -1,0 +1,17 @@
+{
+  "name": "m5-l2-cost-worksheet",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "worksheet": "node worksheet.ts",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "js-tiktoken": "1.0.21"
+  },
+  "devDependencies": {
+    "vitest": "5.1.2",
+    "typescript": "5.9.3",
+    "@types/node": "^22"
+  }
+}

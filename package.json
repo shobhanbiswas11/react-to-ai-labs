@@ -1,0 +1,19 @@
+{
+  "name": "react-to-ai-labs",
+  "private": true,
+  "workspaces": [
+    "m1-l2",
+    "m1-l5",
+    "m1-l7",
+    "m2-l2",
+    "m2-l5",
+    "m2-l7",
+    "m5-l3",
+    "m3-l2",
+    "m3-l4",
+    "m4-l2"
+  ],
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}
